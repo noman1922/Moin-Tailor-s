@@ -1,3 +1,5 @@
+import React from "react";
+
 export function Footer() {
   return (
     <footer id="contact" className="w-full flex flex-col items-center text-center px-margin-mobile bg-primary pt-12 pb-40 md:pb-32">
@@ -13,7 +15,7 @@ export function Footer() {
           Press
         </a>
       </div>
-      <div className="font-body-md text-body-md text-on-primary/60">© 2024 MOIN TAILORS. BESPOKE EXCELLENCE.</div>
+      <div className="font-body-md text-body-md text-on-primary/60">&copy; 2026 MOIN TAILORS. BESPOKE EXCELLENCE.</div>
     </footer>
   );
 }

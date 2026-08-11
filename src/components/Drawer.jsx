@@ -1,3 +1,5 @@
+import React from "react";
+
 export function Drawer({ open, onClose }) {
   return (
     <>
@@ -18,7 +20,7 @@ export function Drawer({ open, onClose }) {
         aria-hidden={!open}
       >
         <div className="px-6 flex justify-between items-center">
-          <h2 className="font-headline-md text-headline-md text-primary">THE COLLECTIONS</h2>
+          <h2 className="font-headline-md text-headline-md text-primary">MOIN TAILORS</h2>
           <button type="button" className="text-secondary" onClick={onClose} aria-label="Close navigation drawer">
             <span className="material-symbols-outlined">close</span>
           </button>
@@ -30,6 +32,13 @@ export function Drawer({ open, onClose }) {
             onClick={onClose}
           >
             <span className="material-symbols-outlined align-middle mr-2">home</span>Home
+          </a>
+          <a
+            className="font-body-lg text-body-lg text-secondary pl-4 hover:bg-surface-container-low transition-all"
+            href="#services"
+            onClick={onClose}
+          >
+            <span className="material-symbols-outlined align-middle mr-2">design_services</span>Services
           </a>
           <a
             className="font-body-lg text-body-lg text-secondary pl-4 hover:bg-surface-container-low transition-all"
@@ -47,17 +56,24 @@ export function Drawer({ open, onClose }) {
           </a>
           <a
             className="font-body-lg text-body-lg text-secondary pl-4 hover:bg-surface-container-low transition-all"
-            href="#about"
+            href="#studio"
             onClick={onClose}
           >
-            <span className="material-symbols-outlined align-middle mr-2">history</span>About
+            <span className="material-symbols-outlined align-middle mr-2">storefront</span>Studio
           </a>
           <a
             className="font-body-lg text-body-lg text-secondary pl-4 hover:bg-surface-container-low transition-all"
-            href="#contact"
+            href="#appointment"
             onClick={onClose}
           >
-            <span className="material-symbols-outlined align-middle mr-2">chat_bubble</span>Contact
+            <span className="material-symbols-outlined align-middle mr-2">event</span>Appointment
+          </a>
+          <a
+            className="font-body-lg text-body-lg text-secondary pl-4 hover:bg-surface-container-low transition-all"
+            href="#faq"
+            onClick={onClose}
+          >
+            <span className="material-symbols-outlined align-middle mr-2">help</span>FAQ
           </a>
         </nav>
       </div>

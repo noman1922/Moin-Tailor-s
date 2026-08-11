@@ -1,6 +1,8 @@
+import React from "react";
+
 export function ProcessTimeline() {
   return (
-    <section id="process" className="py-24 px-margin-mobile md:px-margin-desktop scroll-mt-16">
+    <section id="process" className="py-20 md:py-28 px-margin-mobile md:px-margin-desktop scroll-mt-16 md:scroll-mt-20">
       <div className="text-center mb-16">
         <h2 className="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
           The Creation Process

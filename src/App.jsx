@@ -1,11 +1,15 @@
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Drawer } from "./components/Drawer";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { Hero } from "./sections/Hero";
 import { Intro } from "./sections/Intro";
 import { CollectionsGrid } from "./sections/CollectionsGrid";
+import { ServiceSuite } from "./sections/ServiceSuite";
+import { StudioExperience } from "./sections/StudioExperience";
 import { ProcessTimeline } from "./sections/ProcessTimeline";
+import { Appointment } from "./sections/Appointment";
+import { TrustSections } from "./sections/TrustSections";
 import { MobileBottomNav } from "./sections/MobileBottomNav";
 
 export default function App() {
@@ -38,11 +42,15 @@ export default function App() {
     <>
       <Header onMenuClick={() => setDrawerOpen(true)} />
       <Drawer open={drawerOpen} onClose={() => setDrawerOpen(false)} />
-      <main className="w-full max-w-container-max mx-auto overflow-x-clip pb-32 md:pb-0">
+      <main className="w-full overflow-x-clip pb-32 md:pb-0">
         <Hero />
         <Intro />
+        <ServiceSuite />
         <CollectionsGrid />
+        <StudioExperience />
         <ProcessTimeline />
+        <Appointment />
+        <TrustSections />
       </main>
       <MobileBottomNav />
       <Footer />
